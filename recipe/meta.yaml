@@ -3,7 +3,7 @@
 
 package:
   name: r-extradistr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 84014c85bd23cea3a9e19d87c061da3531a8e81c6c137b2b8e0db3d8c7f8636c
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
